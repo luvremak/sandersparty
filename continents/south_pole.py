@@ -1,0 +1,1 @@
+DATA = {"name": "АНТАРКТИКА", "pwd": "вернадський", "letter": "Т", "solved": False}
